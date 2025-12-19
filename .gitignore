@@ -1,0 +1,21 @@
+# Operating System Files (macOS & Windows)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor & IDE Directories
+.idea/
+.vscode/
+*.sublime-workspace
+
+# Database Backups & Temporary Files
+*.bak
+*.log
+*.tmp
+
+#Ignore PPTX files
+*.pptx
